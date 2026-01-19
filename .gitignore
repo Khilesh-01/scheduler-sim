@@ -6,3 +6,4 @@ charts/
 node_modules/
 include.bak/
 src.bak/
+.gitignore
