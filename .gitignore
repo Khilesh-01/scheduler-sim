@@ -1,0 +1,8 @@
+commands.txt
+output.txt
+.vscode/
+build/
+charts/
+node_modules/
+include.bak/
+src.bak/

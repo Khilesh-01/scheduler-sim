@@ -1,0 +1,38 @@
+[
+    {
+        "pid": "P1",
+        "arrival": 0,
+        "bursts": [
+            5
+        ],
+        "tickets": 20,
+        "priority": 1
+    },
+    {
+        "pid": "P2",
+        "arrival": 1,
+        "bursts": [
+            10
+        ],
+        "tickets": 10,
+        "priority": 2
+    },
+    {
+        "pid": "P3",
+        "arrival": 2,
+        "bursts": [
+            15
+        ],
+        "tickets": 40,
+        "priority": 3
+    },
+    {
+        "pid": "P4",
+        "arrival": 3,
+        "bursts": [
+            7
+        ],
+        "tickets": 30,
+        "priority": 2
+    }
+]

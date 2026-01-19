@@ -1,0 +1,65 @@
+[
+    {
+        "pid": "P1",
+        "arrival": 0,
+        "bursts": [
+            5
+        ],
+        "priority": 3,
+        "deadline": 50
+    },
+    {
+        "pid": "P2",
+        "arrival": 0,
+        "bursts": [
+            10
+        ],
+        "priority": 2,
+        "deadline": 60
+    },
+    {
+        "pid": "P3",
+        "arrival": 1,
+        "bursts": [
+            20
+        ],
+        "priority": 1,
+        "deadline": 80
+    },
+    {
+        "pid": "P4",
+        "arrival": 2,
+        "bursts": [
+            2
+        ],
+        "priority": 5,
+        "deadline": 40
+    },
+    {
+        "pid": "P5",
+        "arrival": 3,
+        "bursts": [
+            3
+        ],
+        "priority": 4,
+        "deadline": 35
+    },
+    {
+        "pid": "P6",
+        "arrival": 5,
+        "bursts": [
+            6
+        ],
+        "priority": 3,
+        "deadline": 55
+    },
+    {
+        "pid": "P7",
+        "arrival": 6,
+        "bursts": [
+            8
+        ],
+        "priority": 2,
+        "deadline": 65
+    }
+]

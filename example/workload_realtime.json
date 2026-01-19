@@ -1,0 +1,32 @@
+[
+    {
+        "pid": "T1",
+        "arrival": 0,
+        "bursts": [
+            1
+        ],
+        "period": 4,
+        "deadline": 4,
+        "priority": 1
+    },
+    {
+        "pid": "T2",
+        "arrival": 0,
+        "bursts": [
+            2
+        ],
+        "period": 5,
+        "deadline": 5,
+        "priority": 2
+    },
+    {
+        "pid": "T3",
+        "arrival": 0,
+        "bursts": [
+            3
+        ],
+        "period": 7,
+        "deadline": 7,
+        "priority": 3
+    }
+]
